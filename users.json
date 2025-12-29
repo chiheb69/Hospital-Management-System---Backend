@@ -1,0 +1,43 @@
+[
+{
+  "firstname": "John",
+  "lastname": "Doe",
+  "email": "johndoe@example.com",
+  "number": "123-456-7890",
+  "age": 30,
+  "gender": "Male",
+  "password": "password123",
+  "type": "Patient"
+},
+
+  {
+    "firstname": "John",
+    "lastname": "Doe",
+    "email": "johndoe@example.com",
+    "number": "+1234567890",
+    "age": 30,
+    "gender": "male",
+    "password": "password123",
+    "type": "Admin"
+  },
+  {
+    "firstname": "Jane",
+    "lastname": "Smith",
+    "email": "janesmith@example.com",
+    "number": "+9876543210",
+    "age": 25,
+    "gender": "female",
+    "password": "password456",
+    "type": "Admin"
+  },
+  {
+    "firstname": "Michael",
+    "lastname": "Johnson",
+    "email": "michaeljohnson@example.com",
+    "number": "+1112223333",
+    "age": 35,
+    "gender": "male",
+    "password": "password789",
+    "type": "Admin"
+  }
+]

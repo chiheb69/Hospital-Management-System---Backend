@@ -1,0 +1,40 @@
+[
+  {
+    "firstname": "John",
+    "lastname": "Doe",
+    "email": "johndoe@example.com",
+    "number": "123-456-7890",
+    "age": 30,
+    "gender": "Male",
+    "appointment_date": "2023-11-22",
+    "department": "Cardiology",
+    "doctor": {
+      "firstname": "Jane",
+      "lastname": "Smith"
+    },
+    "doctor_lname": "Smith",
+    "hasVisited": false,
+    "appointment_time": "10:00 AM",
+    "doctorID": "6473b91c291d445498765433",
+    "patientID": "6473b91c291d445498765432"
+  },
+  {
+    "firstname": "Alice",
+    "lastname": "Johnson",
+    "email": "alicejohnson@example.com",
+    "number": "987-654-3210",
+    "age": 25,
+    "gender": "Female",
+    "appointment_date": "2023-11-23",
+    "department": "Dermatology",
+    "doctor": {
+      "firstname": "Michael",
+      "lastname": "Brown"
+    },
+    "doctor_lname": "Brown",
+    "hasVisited": false,
+    "appointment_time": "11:00 AM",
+    "doctorID": "6473b91c291d445498765434",
+    "patientID": "6473b91c291d445498765432"
+  }
+]
